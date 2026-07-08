@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>집중 타이머</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <img src="BI_기본형.jpg" alt="기관 로고" class="logo">
+    <p class="label">집중 타이머</p>
+    <div class="display" id="display">00:00</div>
+
+    <div class="presets">
+      <button class="preset-btn" data-minutes="15" id="btn15">15분</button>
+      <button class="preset-btn" data-minutes="30" id="btn30">30분</button>
+    </div>
+
+    <div class="actions">
+      <button class="start-btn" id="startBtn" disabled>시작</button>
+      <button class="reset-btn" id="resetBtn" disabled>리셋</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

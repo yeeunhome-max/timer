@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 380px;
+  padding: 48px 40px;
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(30, 58, 138, 0.08);
+  text-align: center;
+}
+
+.logo {
+  max-width: 160px;
+  max-height: 80px;
+  margin: 0 auto 20px;
+  display: block;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #2563eb;
+  margin-bottom: 24px;
+}
+
+.display {
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 72px;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 36px;
+  letter-spacing: 0.03em;
+}
+
+.presets {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.preset-btn {
+  flex: 1;
+  padding: 14px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e3a8a;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.preset-btn:hover {
+  background: #dbeafe;
+}
+
+.preset-btn:active {
+  transform: scale(0.97);
+}
+
+.preset-btn.selected {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.preset-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.start-btn {
+  flex: 2;
+  padding: 16px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  background: #2563eb;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.start-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.start-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.start-btn:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+.reset-btn {
+  flex: 1;
+  padding: 16px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e3a8a;
+  background: #ffffff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.reset-btn:hover:not(:disabled) {
+  background: #eff6ff;
+}
+
+.reset-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.reset-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
